@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Process all valid invoice records","160 invoices processed successfully",Pass,"Terminal output and valid_invoices.csv"
+T02,Missing or empty input,"Display a message when no invoice records are available","No invoice records found",Pass,"Terminal output from practice_test.csv"
+T03,Constraint violation,"Reject invalid quantity or date and continue processing valid rows","2 invalid rows rejected and 2 valid rows processed",Pass,"Terminal output, parser.log and valid_invoices.csv"

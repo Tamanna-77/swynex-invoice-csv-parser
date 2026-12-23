@@ -1,0 +1,30 @@
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-empty field found in invoice row:['TEST-004', '2026-03-09', ' ', '5', '100', '18']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-empty field found in invoice row:['TEST-004', '2026-03-09', ' ', '5', '100', '18']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-empty field found in invoice row:['TEST-004', '2026-03-09', ' ', '5', '100', '18']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-invalid number of fields in invoice row:['TEST-001', '2026-03-06', 'CUST-01', '5', '100']
+ERROR-empty field found in invoice row:['TEST-004', '2026-03-09', ' ', '5', '100', '18']
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-007
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-007
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-007
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-007
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-007
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-007
+ERROR-invalid numeric data in invoice TEST-001
+ERROR-invalid numeric data in invoice TEST-007
