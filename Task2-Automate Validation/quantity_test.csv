@@ -1,0 +1,4 @@
+invoice_id,date,customer_code,quantity,unit_price,tax_rate
+TEST001,2026-12-25,C001,5,100,18
+TEST002,2026-12-25,C002,0,200,10
+TEST003,2026-12-25,C003,-3,150,12
